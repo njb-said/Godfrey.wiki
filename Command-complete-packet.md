@@ -1,5 +1,6 @@
 ## The command complete packet
-The command complete packet is sent by a server whenever a command is no longer blocking (aka. it has finished executing)  
+The command complete packet is sent by a server whenever a command is no longer blocking (aka. it has finished executing).  
+Packet type is: **COMMANDCOMPLETE**  
 
 ## Packet Layout
 Within the `data` object you would have the following:
