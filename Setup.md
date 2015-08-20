@@ -6,8 +6,8 @@ To setup Godfrey you will need a few things
 - You agree by using this software to [this disclaimer](https://github.com/njb-said/Godfrey/blob/master/DISCLAIMER.md).
 
 ## Setup Guide: Getting the jar file
-Visit the [releases page](https://github.com/njb-said/Godfrey/releases) and download the latest version of `Godfrey.jar`.
-This can be done (for v1.0) using the following command:
+Visit the [releases page](https://github.com/njb-said/Godfrey/releases) and download the latest version of `Godfrey.jar`.  
+This can be done (for v1.0) using the following command:  
 `wget https://github.com/njb-said/Godfrey/releases/download/1.0/Godfrey.jar`  
 or upload it to your server into a directory you wish.
 
