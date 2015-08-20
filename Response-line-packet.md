@@ -2,7 +2,8 @@
 The response line packet is sent from the java application whenever a command it is executing outputs something.  
 For example if you run `free -m` via ssh/command line you would get this:
 ![free -m](https://imnjb.me/i/5M3oS6.png)  
-Well, if you request the same command (`free -m`) be run via Godfrey each line of the image above, would be a separate response line packet.
+Well, if you request the same command (`free -m`) be run via Godfrey each line of the image above, would be a separate response line packet.  
+Packet type is: **RESPONSELINE**. Please read [Packet-Spec](https://github.com/njb-said/Godfrey/wiki/Packet-Spec) for more information about how packets work.  
 
 ## Packet Layout
 Within the `data` object you would have the following:
