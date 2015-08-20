@@ -1,4 +1,4 @@
-# Preface
+## Preface
 Please read the [Packet Spec wiki page](https://github.com/njb-said/Godfrey/wiki/Packet-Spec) for additional information regarding the general layout of packets sent/received.
 
 ## Via Web Interface (Recommended)
