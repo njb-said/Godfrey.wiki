@@ -10,6 +10,7 @@ It **requires [redis](http://redis.io) to function**, so get yourself a redis se
 
 ### Roadmap + Targets
 - [ ] Add a proper config (either .json or .properties file)
+- [ ] Let redis be more flexible (allow database id choosing)
 - [ ] Create Web UI
 - [ ] Add auto-reconnect instead of terminate when redis goes offline
 - [ ] Make a setup guide
