@@ -1,7 +1,7 @@
-# The command complete packet
+## The command complete packet
 The command complete packet is sent by a server whenever a command is no longer blocking (aka. it has finished executing)  
 
-# Packet Layout
+## Packet Layout
 Within the `data` object you would have the following:
 - `statusId` this is the exit code the command. A zero exit code means a normal exit/termination, a non-zero code means an abnormal exit.
 - `command` the command you executed (for identification purposes)
