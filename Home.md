@@ -13,5 +13,5 @@ It **requires [redis](http://redis.io) to function**, so get yourself a redis se
 - [ ] Let redis be more flexible (allow database id choosing)
 - [ ] Create Web UI
 - [ ] Add auto-reconnect instead of terminate when redis goes offline
-- [ ] Make a setup guide
+- [x] Make a setup guide
 - [x] Create wiki
