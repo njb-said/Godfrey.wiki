@@ -24,4 +24,4 @@ To run the java app and connect to a redis server running on *redis.yourserver.c
 `java -jar Godfrey.jar redis.yourserver.com 6379 abcdef`
 
 **My problem is not listed here! HELP**  
-Don't panic, email me at [contact@imnjb.me](mailto:contact@imnjb.me) with as **lots of detail** and error logs if you have them. I'll try to respond as quick as I can!
+Don't panic, email me at [contact@imnjb.me](mailto:contact@imnjb.me) with **lots of detail** and error logs if you have them. I'll try to respond as quick as I can!
