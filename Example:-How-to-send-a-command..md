@@ -1,5 +1,6 @@
 ## Preface
-Please read the [Packet Spec wiki page](https://github.com/njb-said/Godfrey/wiki/Packet-Spec) for additional information regarding the general layout of packets sent/received.
+Please read the [Packet Spec wiki page](https://github.com/njb-said/Godfrey/wiki/Packet-Spec) for additional information regarding the general layout of packets sent/received.  
+Packet type is: **COMMANDREQUEST**  
 
 ## Via Web Interface (Recommended)
 **Coming Soon**
