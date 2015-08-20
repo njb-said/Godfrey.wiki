@@ -1,6 +1,9 @@
 # Preface
 Please read the [Packet Spec wiki page](https://github.com/njb-said/Godfrey/wiki/Packet-Spec) for additional information regarding the general layout of packets sent/received.
 
+# Via Web Interface (Recommended)
+**Coming Soon**
+
 # How to send a command to a specific server
 To send a command you will need to publish data to the redis channel `godfrey-comms` in JSON format.
 The JSON object must consist of the following:
